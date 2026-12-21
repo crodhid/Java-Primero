@@ -1,0 +1,17 @@
+package Ejercicio09;
+
+import java.util.Map;
+
+public class Ejercicio09 {
+
+	public static void main(String[] args) {
+		
+		
+		Map<String, String> miMapaCensura ;
+		
+		miMapaCensura.
+		
+	}
+	
+	
+}

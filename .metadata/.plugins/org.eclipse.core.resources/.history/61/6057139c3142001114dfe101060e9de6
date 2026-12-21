@@ -1,0 +1,12 @@
+package Ejercicio12;
+
+public class Ejercicio12 {
+
+	public static void main(String[] args) {
+		
+		String [] nombre = {"Cristian", "Ruben"};
+		String  [] apellido = {"Rodríguez", "Hidalgo"};
+		String [] telefono = {"12334566", "121212121"};
+	}
+	
+}

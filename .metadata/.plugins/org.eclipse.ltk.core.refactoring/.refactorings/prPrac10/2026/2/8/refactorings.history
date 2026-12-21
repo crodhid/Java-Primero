@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;LibreriaFechasJava8.java&apos; to &apos;prPrac13/src/prPrac13&apos;&#x0D;&#x0A;- Original project: &apos;prPrac10&apos;&#x0D;&#x0A;- Destination element: &apos;prPrac13/src/prPrac13&apos;&#x0D;&#x0A;- Original element: &apos;ejercicio06.LibreriaFechasJava8.java&apos;" description="Copy compilation unit" destination="=prPrac13/src&lt;prPrac13" element1="/src&lt;ejercicio06{LibreriaFechasJava8.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1771249823529" units="1" version="1.0"/>
+</session>

@@ -1,0 +1,100 @@
+hello , hola
+goodbye , adiós
+please , por favor
+thank you , gracias
+yes , sí
+no , no
+house , casa
+dog , perro
+cat , gato
+water , agua
+food , comida
+bread , pan
+milk , leche
+coffee , café
+book , libro
+table , mesa
+chair , silla
+bed , cama
+door , puerta
+window , ventana
+street , calle
+city , ciudad
+country , país
+school , escuela
+work , trabajo
+money , dinero
+time , tiempo
+day , día
+night , noche
+morning , mañana
+afternoon , tarde
+week , semana
+month , mes
+year , año
+man , hombre
+woman , mujer
+child , niño
+family , familia
+friend , amigo
+name , nombre
+love , amor
+life , vida
+death , muerte
+world , mundo
+sun , sol
+moon , luna
+sky , cielo
+sea , mar
+river , río
+tree , árbol
+flower , flor
+earth , tierra
+fire , fuego
+air , aire
+red , rojo
+blue , azul
+green , verde
+white , blanco
+black , negro
+big , grande
+small , pequeño
+good , bueno
+bad , malo
+new , nuevo
+old , viejo
+fast , rápido
+slow , lento
+hot , caliente
+cold , frío
+easy , fácil
+difficult , difícil
+open , abierto
+closed , cerrado
+happy , feliz
+sad , triste
+to eat , comer
+to drink , beber
+to sleep , dormir
+to speak , hablar
+to walk , caminar
+to run , correr
+to read , leer
+to write , escribir
+to see , ver
+to listen , escuchar
+to think , pensar
+to know , saber
+can , poder
+to want , querer
+to go , ir
+to come , venir
+to give , dar
+to have , tener
+to be , ser
+one , uno
+two , dos
+three , tres
+four , cuatro
+five , cinco
+computer , ordenador

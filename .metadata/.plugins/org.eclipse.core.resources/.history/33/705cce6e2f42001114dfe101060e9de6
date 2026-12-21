@@ -1,0 +1,42 @@
+package Ejercicio10;
+
+import java.io.BufferedWriter;
+import java.io.File;
+import java.io.FileWriter;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+public class Ejercicio10 {
+
+	public static void main(String[] args) {
+		
+		
+		File archivo = new File("./src/Ejercicio10/datos1.txt");
+
+		List<Integer> listaNumeros = new ArrayList<>();
+
+		// 1. Leer
+		try (Scanner sc = new Scanner(archivo)) {
+		    while (sc.hasNextInt()) {
+		        listaNumeros.add(sc.nextInt());
+		    }
+		}
+
+		System.out.println(listaNumeros);
+		listaNumeros.sort(new ordenaNumeros());
+		System.out.println(listaNumeros);
+
+		// 2. Escribir
+		try (BufferedWriter escribir = new BufferedWriter(new FileWriter(archivo))) {
+		    for (Integer n : listaNumeros) {
+		        escribir.write(n.toString());
+		        escribir.newLine();
+		    }
+		}
+
+		
+		
+	}
+	
+}

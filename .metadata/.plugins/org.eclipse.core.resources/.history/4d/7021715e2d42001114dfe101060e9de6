@@ -1,0 +1,32 @@
+package Ejercicio10;
+
+import java.io.File;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+public class Ejercicio10 {
+
+	public static void main(String[] args) {
+		
+		File archivo = new File("./src/Ejercicio10/datos1.txt");
+		
+		try (Scanner sc = new Scanner(archivo)){
+			
+			List<Integer> listaNumeros = new ArrayList<>();
+			
+			while (sc.hasNext()) {
+				listaNumeros.add(sc.nextInt());
+			}
+			
+			listaNumeros.sort(new ordenaNumeros());
+			
+			
+		} catch (Exception e) {
+			// TODO: handle exception
+		}
+		
+		
+	}
+	
+}

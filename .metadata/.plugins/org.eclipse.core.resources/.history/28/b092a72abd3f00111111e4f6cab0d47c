@@ -1,0 +1,22 @@
+package Ejercicio09;
+
+import java.util.Map;
+import java.util.TreeMap;
+
+public class Ejercicio09 {
+
+	public static void main(String[] args) {
+		
+		
+		Map<String, String> miMapaCensura = new TreeMap<>();
+		
+		miMapaCensura.put("acordarme", "recordar");
+		miMapaCensura.put("hidalgo", "noble");
+		
+		
+		
+		
+	}
+	
+	
+}

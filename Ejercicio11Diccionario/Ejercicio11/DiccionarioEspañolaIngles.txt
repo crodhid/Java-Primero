@@ -1,0 +1,99 @@
+hola , hello
+adiós , goodbye
+por favor , please
+gracias , thank you
+sí , yes
+no , no
+casa , house
+perro , dog
+gato , cat
+agua , water
+comida , food
+pan , bread
+leche , milk
+café , coffee
+libro , book
+mesa , table
+silla , chair
+cama , bed
+puerta , door
+ventana , window
+calle , street
+ciudad , city
+país , country
+escuela , school
+trabajo , work
+dinero , money
+tiempo , time
+día , day
+noche , night
+mañana , morning
+tarde , afternoon
+semana , week
+mes , month
+año , year
+hombre , man
+mujer , woman
+niño , child
+familia , family
+amigo , friend
+nombre , name
+amor , love
+vida , life
+muerte , death
+mundo , world
+sol , sun
+luna , moon
+cielo , sky
+mar , sea
+río , river
+árbol , tree
+flor , flower
+tierra , earth
+fuego , fire
+aire , air
+rojo , red
+azul , blue
+verde , green
+blanco , white
+negro , black
+grande , big
+pequeño , small
+bueno , good
+malo , bad
+nuevo , new
+viejo , old
+rápido , fast
+lento , slow
+caliente , hot
+frío , cold
+fácil , easy
+difícil , difficult
+abierto , open
+cerrado , closed
+feliz , happy
+triste , sad
+comer , to eat
+beber , to drink
+dormir , to sleep
+hablar , to speak
+caminar , to walk
+correr , to run
+leer , to read
+escribir , to write
+ver , to see
+escuchar , to listen
+pensar , to think
+saber , to know
+poder , can
+querer , to want
+ir , to go
+venir , to come
+dar , to give
+tener , to have
+ser , to be
+uno , one
+dos , two
+tres , three
+cuatro , four
+cinco , five

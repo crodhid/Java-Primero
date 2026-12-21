@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Move 3 elements to &apos;prExamenA/src/prExamenA&apos;&#x0D;&#x0A;- Original project: &apos;prExamenA&apos;&#x0D;&#x0A;- Destination element: &apos;prExamenA/src/prExamenA&apos;&#x0D;&#x0A;- Original elements:&#x0D;&#x0A;     LibFechas8.java&#x0D;&#x0A;     AgendaTalleres.java&#x0D;&#x0A;     MiExcepcion.java&#x0D;&#x0A;- Update references to refactored element" description="Move files" destination="/src&lt;prExamenA" element1="LibFechas8.java" element2="AgendaTalleres.java" element3="MiExcepcion.java" files="3" flags="589830" folders="0" id="org.eclipse.jdt.ui.move" policy="org.eclipse.jdt.ui.moveResources" qualified="false" references="true" stamp="1772696401168" units="0" version="1.0"/>
+</session>

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename type &apos;prPrac21.Ejercicio01&apos; to &apos;Ejercicio02&apos;&#x0D;&#x0A;- Original project: &apos;prPrac21&apos;&#x0D;&#x0A;- Original element: &apos;prPrac21.Ejercicio01&apos;&#x0D;&#x0A;- Renamed element: &apos;prPrac21.Ejercicio02&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename type &apos;Ejercicio01&apos;" flags="589830" id="org.eclipse.jdt.ui.rename.type" input="/src&lt;prPrac21{Ejercicio01.java[Ejercicio01" matchStrategy="1" name="Ejercicio02" qualified="false" references="true" similarDeclarations="false" stamp="1774268124650" textual="false" version="1.0"/>
+</session>

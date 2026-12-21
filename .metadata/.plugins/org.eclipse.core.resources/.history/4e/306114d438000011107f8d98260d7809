@@ -1,0 +1,73 @@
+package ejercicio02;
+
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Iterator;
+import java.util.List;
+import java.util.ListIterator;
+
+public class Ejercicio02 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+		//Creo mi isla predefinida a objetos de tipo String
+		List<String> miLista = new ArrayList<String>();
+		
+		//Relleno mi cadena
+		miLista.add("Hola");
+		miLista.add("me");
+		miLista.add("llamo");
+		miLista.add("Cristian");
+		miLista.add("y tengo");
+		miLista.add("20 años");
+		
+		//La recorro con un bucle foreach
+		for (String elem : miLista) {
+			System.out.print(elem + " ");
+		}
+		
+		System.out.println();
+		//Creo el objeto iterator
+		Iterator<String> it = miLista.iterator();
+		
+		System.out.println("Bucle recorrido con iterator");
+		while (it.hasNext()) {
+			System.out.print(it.next() + " ");
+		}
+
+		
+		//La recorro con listiterator que va hacia atras
+		System.out.println("\n\nOrden inverso con list iterator ");
+		for(ListIterator<String> li = miLista.listIterator(); li.hasPrevious();)
+		System.out.println(li.previous());
+		
+		
+		//Numero del tamaño de nuestra lista
+		System.out.println("Número de elementos de mi lista");
+		System.out.println("Mi lista tiene " + miLista.size() + " elementos");
+		
+		
+		//Mostrar posiciones de mi lista
+		System.out.println("Muestro las posiciones 1, 3 , 5 de mi lista");
+		System.out.println(miLista.get(1));
+		System.out.println(miLista.get(3));
+		System.out.println(miLista.get(5));
+		
+		
+		//Ordeno mi lista de forma ascendente y descendente
+		Collections.sort(miLista);
+		System.out.println("Mi lista ordenada de forma ascendente");
+		System.out.println(miLista);
+		
+		
+		//Este metodo dentro de collections hace que se ordene al reves
+		Collections.sort(miLista, Collections.reverseOrder());
+		System.out.println("Mi lista ordenada de forma descendente");
+		System.out.println(miLista);
+		
+
+		
+	}
+
+}

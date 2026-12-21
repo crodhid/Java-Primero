@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry excluding="examenAlum/" kind="src" path="prExamenAñoPasado"/>
+	<classpathentry kind="src" path="prExamenAñoPasado/examenAlum"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>

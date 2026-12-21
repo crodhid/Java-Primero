@@ -1,0 +1,21 @@
+package Ejercicio10;
+
+import java.io.File;
+import java.util.Scanner;
+
+public class Ejercicio10 {
+
+	public static void main(String[] args) {
+		
+		File archivo = new File("./src/Ejercicio10/datos1.txt");
+		
+		try (Scanner sc = new Scanner(null)){
+			
+		} catch (Exception e) {
+			// TODO: handle exception
+		}
+		
+		
+	}
+	
+}

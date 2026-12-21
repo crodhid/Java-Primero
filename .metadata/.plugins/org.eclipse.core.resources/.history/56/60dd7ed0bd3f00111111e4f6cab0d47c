@@ -1,0 +1,28 @@
+package Ejercicio09;
+
+import java.nio.file.Path;
+import java.util.Map;
+import java.util.Scanner;
+import java.util.TreeMap;
+
+public class Ejercicio09 {
+
+	public static void main(String[] args) {
+		
+		
+		Map<String, String> miMapaCensura = new TreeMap<>();
+		
+		miMapaCensura.put("acordarme", "recordar");
+		miMapaCensura.put("hidalgo", "noble");
+		Path archivo = Path.of("./src/Ejercicio09/datos1.txt");
+		try (Scanner sc = new Scanner(archivo)){
+			
+		} catch (Exception e) {
+			// TODO: handle exception
+		}
+		
+		
+	}
+	
+	
+}

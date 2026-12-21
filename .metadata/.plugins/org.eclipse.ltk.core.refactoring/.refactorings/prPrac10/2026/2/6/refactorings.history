@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;Ejercicio06&apos; to &apos;ejercicio06&apos;&#x0D;&#x0A;- Original project: &apos;prPrac10&apos;&#x0D;&#x0A;- Original element: &apos;prPrac10/src/Ejercicio06&apos;&#x0D;&#x0A;- Renamed element: &apos;prPrac10/src/ejercicio06&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;Ejercicio06&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;Ejercicio06" name="ejercicio06" qualified="false" references="true" stamp="1770376335647" textual="false" version="1.0"/>
+</session>

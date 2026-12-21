@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename local variable &apos;i&apos; in &apos;prPrueba.PruebasArraydeNumerosAObjetos.main(...)&apos; to &apos;fila&apos;&#x0D;&#x0A;- Original project: &apos;prPrueba&apos;&#x0D;&#x0A;- Original element: &apos;prPrueba.PruebasArraydeNumerosAObjetos.main(String[]).i&apos;&#x0D;&#x0A;- Renamed element: &apos;i&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename local variable &apos;i&apos;" id="org.eclipse.jdt.ui.rename.local.variable" input="/src&lt;prPrueba{PruebasArraydeNumerosAObjetos.java[PruebasArraydeNumerosAObjetos~main~\[QString;@i!245!253!249!249!I!0!false" name="fila" references="true" stamp="1768484812863" version="1.0"/>
+</session>
